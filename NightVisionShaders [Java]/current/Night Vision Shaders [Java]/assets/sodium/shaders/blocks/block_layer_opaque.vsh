@@ -45,7 +45,7 @@ void main() {
     _vert_init();
 
     inChunkPos = _vert_position.xyz;
-    inWorldPos = vec4(_vert_position + u_RegionOffset + _get_draw_translation(_draw_id), 1.0);
+    inWorldPos = vec4(_vert_position + u_RegionOffset + _get_draw_translation(_draw_id) - u_CameraOffset, 1.0);
     inScreenPos = u_ProjectionMatrix * u_ModelViewMatrix * inWorldPos;
 
     #ifdef USE_FOG

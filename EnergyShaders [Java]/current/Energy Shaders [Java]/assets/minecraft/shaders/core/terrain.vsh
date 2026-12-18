@@ -8,6 +8,7 @@
      Defines that used to be in the .json-files
 |* ============================================= */
 #define CHUNK_SECTION_INSTEAD_OF_DYNAMIC_TRANSFORMS
+#define COMPRESSED_VERTEX_DATA
 
 /* ============================================= *|
                      Main Render

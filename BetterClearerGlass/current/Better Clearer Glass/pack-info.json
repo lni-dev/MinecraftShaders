@@ -1,7 +1,7 @@
 {
   "pack" : {
     "name" : "Better Clearer Glass",
-    "version" : "1.0.8",
+    "version" : "1.0.9",
     "release-type" : "release",
 
     "authors" : [
@@ -29,7 +29,9 @@
       "26.1.1",
       "26.1.2",
       "26.2",
-      "26.3"
+      "26.3",
+      "26.4",
+      "26.4.1"
     ],
     "supported-mc-versions-short" : [
       "1.21",
@@ -48,7 +50,9 @@
       "26.1.1",
       "26.1.2",
       "26.2",
-      "26.3"
+      "26.3",
+      "26.4",
+      "26.4.1"
     ],
 
     "modrinth" : {
